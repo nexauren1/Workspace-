@@ -56,9 +56,9 @@ The contact form validates the required fields and opens the visitor's default e
 ## Deploy with GitHub Pages
 
 1. Open repository Settings → Pages.
-2. Under Build and deployment → Source, select GitHub Actions.
-3. The included workflow at .github/workflows/pages.yml deploys the site when changes are pushed to main.
-4. Open the Actions tab and check that the Pages workflow completed successfully.
+2. Under Build and deployment → Source, select **Deploy from a branch**.
+3. Select branch **main** and folder **/(root)**, then save.
+4. Open Settings → Pages again and wait for GitHub to show the published address.
 5. The public project site normally uses the address https://nexauren1.github.io/Workspace-/.
 
 GitHub Pages is public. Do not place passwords, API keys, private customer data or other secrets in this repository.
@@ -80,7 +80,7 @@ GitHub Pages is public. Do not place passwords, API keys, private customer data 
 - No framework, external JavaScript library, icon library or build tool is required.
 - The CSS imports DM Sans and Manrope from Google Fonts. If you prefer a fully self-hosted site, remove the @import line and use the system font fallbacks.
 - The site is static and can be hosted on GitHub Pages or any standard static hosting provider.
-- The included Pages workflow is for the Nexauren demonstration repository. Remove the .github/workflows/pages.yml file from a customer ZIP if the buyer will deploy to their own hosting account and does not need the sample workflow.
+- The product package should contain only the website files and customer documentation, not Git repository metadata.
 
 ## License
 
