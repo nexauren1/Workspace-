@@ -1,36 +1,35 @@
-RESPONSIVE CORPORATE WEBSITE TEMPLATE — SINGLE PROJECT LICENSE
-Version 1.0.0
+NORTHLINE — MULTI-PAGE WEBSITE TEMPLATE
+SINGLE-SITE PRODUCT LICENSE
+Version 1.1.0
 
-This license applies to the website template files supplied with this product ("Template").
+This license text is intended to accompany a valid purchase of the Northline template package. The GitHub preview repository is public; access to that repository is not proof of purchase and does not create an exclusive or private download.
 
 1. PERMITTED USE
-After purchasing a valid license, the licensee may:
-- Use the Template to create one personal or commercial end product.
-- Customize, modify and combine the Template with their own text, branding, images and other content.
+After purchasing a valid license from the authorized seller, the licensee may:
+- Use the template to create one customized website for one business or one client project.
+- Edit, adapt and combine the template with the licensee's own text, branding, images and other content.
 - Publish the customized end product on one production website.
-- Use the customized end product for their own business or for one client project.
+- Make reasonable backup copies for the same project.
 
 2. RESTRICTIONS
 The licensee may not:
-- Resell, sublicense, share, redistribute or publicly make available the Template source files as a standalone product.
-- Claim authorship of the original Template.
-- Include the Template, modified or unmodified, in another template, theme, UI kit or stock-asset product intended for redistribution.
-- Share the purchased download with people who have not obtained their own license.
-- Use the Template or its contents for unlawful, misleading or infringing purposes.
+- Resell, sublicense, share or redistribute the template files as a standalone product.
+- Publish the template source files as a competing template, theme, UI kit or stock-asset product.
+- Claim authorship of the original template.
+- Share a purchased customer download with people who have not obtained their own license.
+- Use the template or its contents for unlawful, misleading or infringing purposes.
 
 3. THIRD-PARTY MATERIALS
-The supplied version is designed to avoid bundled stock photography, paid icon packs and third-party JavaScript libraries. The visual assets are original SVG and CSS artwork included in the package. Any material added by the licensee must be used under its own applicable license.
+The supplied template uses local HTML, CSS, JavaScript and SVG artwork. No paid stock photos, paid fonts or third-party JavaScript libraries are intentionally bundled. Any assets added by the licensee must be used under their own applicable terms.
 
 4. OWNERSHIP
-The Template remains the intellectual property of its original author. This license grants usage rights and does not transfer copyright or ownership.
+The original template remains the intellectual property of its author. This license grants usage rights only; it does not transfer copyright or ownership.
 
-5. NO WARRANTY
-The Template is provided "as is", without a guarantee that it will suit every project, browser, hosting environment or business purpose. The licensee is responsible for testing and adapting the customized end product before launch.
+5. LIMITATIONS
+The template is supplied as a static front-end website. It does not include hosting, a domain, a database, a CMS, payments, bookings, analytics, server-side form delivery, ongoing maintenance or a guarantee of search ranking, sales or business results.
 
 6. SUPPORT AND UPDATES
-Support and updates are provided only when expressly stated on the product sales page. No ongoing maintenance is implied.
+Support, updates and delivery terms apply only when expressly stated on the sales page or in the purchase terms. No ongoing maintenance is implied by this license.
 
-7. QUESTIONS
-For licensing questions, contact the seller through the marketplace where the Template was purchased.
-
-This plain-language license is a product template and is not individualized legal advice.
+7. NO INDIVIDUALIZED LEGAL ADVICE
+This is plain-language product license text, not individualized legal advice. The seller should review it for the applicable marketplace, jurisdiction and sales model before offering the product.

@@ -1,66 +1,70 @@
-# Responsive Corporate Website Template
+# Northline — Multi-page Corporate Website Template
 
-A polished, single-page corporate website template for small businesses, consultancies, agencies and professional service providers.
+A responsive, multi-page HTML template for consultancies and professional service businesses. Northline is fictional demo branding; all copy is illustrative and must be replaced before a real business launch.
 
-## Product details
+## Product facts
 
-- **Format:** HTML, CSS and vanilla JavaScript
-- **Layout:** One complete, responsive page
-- **Dependencies:** None
-- **Build tools:** None
-- **External assets:** None required
-- **Contact:** Configurable email link, optional WhatsApp link and a form that prepares an email in the visitor's default email application
-- **License:** One customized end product; see LICENSE.txt
+- **Format:** Static HTML, CSS and vanilla JavaScript.
+- **Pages:** Home, About, Services, three individual service pages, Process, FAQs and Contact.
+- **URL structure:** Each page has its own folder and \`index.html\`, so pages use readable directory URLs such as \`/about/\` and \`/services/business-strategy/\`.
+- **Dependencies:** No framework, package manager, build step, external font, icon library or JavaScript library is required.
+- **Assets:** Original CSS/SVG visual elements and a local SVG favicon. No stock photography is bundled.
+- **Contact:** Email-app handoff using \`mailto:\`; the form does not send to a server, store submissions or guarantee delivery.
+- **Optional WhatsApp:** A link appears only after a valid international number is configured in \`assets/js/main.js\`.
+- **Not included:** CMS, admin panel, database, login, booking, payments, analytics, newsletter service, hosting, domain registration or server-side form processing.
 
-## Included sections
+## Included pages and URLs
 
-1. Sticky navigation and mobile menu
-2. Hero and primary call to action
-3. Focus / capability strip
-4. Company introduction
-5. Service cards
-6. Why choose us
-7. Three-step process
-8. Sample testimonials
-9. Frequently asked questions
-10. Contact form and footer
+| Page | URL path |
+|---|---|
+| Home | \`/\` |
+| About | \`/about/\` |
+| Services overview | \`/services/\` |
+| Business strategy | \`/services/business-strategy/\` |
+| Digital presence | \`/services/digital-presence/\` |
+| Operations & growth | \`/services/operations/\` |
+| Process | \`/process/\` |
+| FAQs | \`/faq/\` |
+| Contact | \`/contact/\` |
+
+The paths above are relative to the website root. When hosted as a GitHub Pages project site, the repository prefix appears before them.
 
 ## Files
 
-- index.html — Complete website structure and demo content
-- assets/css/styles.css — Responsive design system and visual styling
-- assets/js/main.js — Mobile navigation, contact form hand-off and subtle motion
-- assets/images/favicon.svg — Editable SVG favicon
-- documentation/QUICK-START.pdf — Quick installation guide
-- documentation/CUSTOMIZATION.md — Customization reference
-- LICENSE.txt — Product license
-- CHANGELOG.md — Version history
+- \`index.html\` — Home page.
+- \`about/index.html\`, \`services/**/index.html\`, \`process/index.html\`, \`faq/index.html\`, \`contact/index.html\` — Individual page documents.
+- \`assets/css/styles.css\` — Shared design system.
+- \`assets/css/pages.css\` — Multi-page layouts and responsive page components.
+- \`assets/js/main.js\` — Mobile navigation, contact handoff, optional WhatsApp link and subtle motion.
+- \`assets/images/favicon.svg\` — Editable favicon.
+- \`documentation/QUICK-START.md\` — Installation and launch checklist.
+- \`documentation/CUSTOMIZATION.md\` — Editing and configuration guide.
+- \`PRODUCT-FACTS.md\` — Accurate feature and limitation summary.
+- \`LICENSE.txt\` — Single-site product license text.
 
-## Preview locally
+## Quick start
 
-1. Extract the ZIP archive.
-2. Open index.html in a modern browser.
-3. Edit the sample business name, copy and contact details before publishing.
-4. Test the page at mobile, tablet and desktop widths.
+1. Download and extract the product package.
+2. Keep the folder structure intact.
+3. Open \`index.html\` in a browser to preview the home page.
+4. Open the other folders to inspect their pages.
+5. Read \`documentation/QUICK-START.md\` before publishing.
 
-No package manager, framework, command line or build step is required.
+## Contact form limitations
 
-## Important contact-form note
+The contact form validates required fields and creates a \`mailto:\` link. It opens the visitor's default email application with the message prepared. The visitor must review and send it. This static website has no server, database or form endpoint, and cannot confirm that an email was sent. For direct form delivery, connect a separate provider or backend and update the privacy information.
 
-The form does not send information to a server and does not store submissions. It validates the fields and opens the visitor's default email application with a message prepared. Visitors must review and send the email themselves. Connect a backend or a form service if you need server-side submissions.
+## Honest-content checklist
 
-## Before publishing
+- Replace the fictional Northline branding and all example copy.
+- Do not publish fictional testimonials, client logos, awards, statistics or case studies.
+- Describe only services you actually provide.
+- Replace \`hello@example.com\` and test the email handoff.
+- Configure WhatsApp only with a verified number.
+- Update every page's title, meta description and Open Graph copy.
+- Check every navigation link and test at phone, tablet and desktop widths.
+- Add your own privacy, legal, cookie or tracking disclosures if your final site uses tools that require them.
 
-- Replace the fictional Northline business identity and every sample paragraph.
-- Replace the sample testimonials with real, authorized client feedback or remove that section.
-- Set the correct contact email in assets/js/main.js.
-- Set any WhatsApp number only after confirming the international country code.
-- Replace any sample links and update SEO metadata in index.html.
-- Check privacy, legal, tax and accessibility requirements that apply to your business.
-- Test every link and form interaction.
+## Public preview notice
 
-## Deploy
-
-This is a static website. Upload the extracted files to GitHub Pages or any static web host. The index.html file must remain at the website root.
-
-The product package is intentionally separate from Git repository metadata and deployment workflow files.
+This GitHub repository is public and its source files can be inspected or cloned by anyone. Treat it as a preview/demo repository, not a protected customer download. Do not advertise the source code as exclusive or access-controlled. Provide the buyer package separately through the chosen sales platform, and make sure its contents and version match the product listing.

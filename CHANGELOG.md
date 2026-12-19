@@ -1,11 +1,13 @@
 # Changelog
 
-## 1.0.0 — Corporate one-page release
-- Replaced the previous multi-page demo with one complete corporate landing page.
-- Added responsive navigation, service cards, company introduction, differentiators, process, testimonials, FAQ and contact sections.
-- Rebuilt the design system with a self-contained color palette and system-font stack.
-- Removed external font, icon and JavaScript library dependencies.
-- Added accessible navigation controls, visible keyboard focus and reduced-motion support.
-- Added a contact form that prepares an email without claiming server-side delivery.
-- Added setup and customization documentation plus a single-project license.
-- Prepared the template for a lightweight customer ZIP package.
+## 1.1.0 — Multi-page release
+- Replaced the single-page section layout with nine separate HTML pages and directory-based URLs.
+- Added About, Services, three individual service pages, Process, FAQs and Contact.
+- Added shared navigation and footer links across every page.
+- Added page-specific titles, meta descriptions and Open Graph metadata.
+- Removed fictional testimonial cards and star ratings.
+- Marked Northline as fictional demonstration content throughout the preview.
+- Improved contact form messaging: the sample recipient must be configured, and the form only prepares a mail draft.
+- Added page-specific responsive styling and more complete documentation.
+- Corrected the README file list to reference the Markdown quick-start guide that actually exists.
+- Added a product facts sheet and clarified that the GitHub preview repository is public.

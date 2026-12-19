@@ -1,61 +1,37 @@
 # Customization Guide
 
-This template uses plain HTML, CSS and JavaScript. You can edit it with any text editor. No package manager or build step is required.
+## 1. Replace the fictional identity
+The business name “Northline” and the consulting copy are demonstration content. Replace all brand references, headings, paragraphs, service labels and footer text in the HTML files. Do not leave fictional company claims on a live website.
 
-## 1. Change the business identity
+## 2. Edit each page
+- \`index.html\`: home page.
+- \`about/index.html\`: business introduction and principles.
+- \`services/index.html\`: service overview.
+- \`services/business-strategy/index.html\`: first service detail page.
+- \`services/digital-presence/index.html\`: second service detail page.
+- \`services/operations/index.html\`: third service detail page.
+- \`process/index.html\`: project process.
+- \`faq/index.html\`: common questions.
+- \`contact/index.html\`: contact details and form.
 
-Open index.html.
+Each HTML page has its own title, meta description and Open Graph tags. Update them individually to match the page content.
 
-- Replace every visible occurrence of Northline with your business name.
-- Update the hero heading and paragraph to explain what your business does.
-- Rewrite the About, Services, Why Us and Process sections.
-- Replace the sample FAQ answers with accurate information about your business.
-- Update the footer description and copyright name.
+## 3. Configure email
+Open \`assets/js/main.js\` and edit \`SITE_CONFIG.contactEmail\`. Replace the sample address with an inbox you actively monitor. Until you configure a real address, the form will not open a mail draft.
 
-The word Northline is demo content, not a required product name.
+The form creates a \`mailto:\` link. It does not send messages to a server, save submissions or confirm delivery. For server-side submissions, connect a separate secure form provider or backend and update the interface and privacy disclosures.
 
-## 2. Change the contact email
+## 4. Configure WhatsApp
+Set \`SITE_CONFIG.whatsappNumber\` in \`assets/js/main.js\` to an international number with country code and digits only. Use 8–15 digits. Leave it empty to keep the WhatsApp link hidden. Test the link on a phone.
 
-Open assets/js/main.js and find SITE_CONFIG near the top.
+## 5. Change colours and layout
+Edit the CSS custom properties in \`assets/css/styles.css\`. Multi-page components and responsive layouts are in \`assets/css/pages.css\`. Check text contrast after changing any colour.
 
-Set contactEmail to your real business email address, for example:
+## 6. Change the favicon
+Replace \`assets/images/favicon.svg\`. Keep the file path or update the favicon link in every HTML page.
 
-    contactEmail: "contact@yourbusiness.com"
+## 7. Rename URLs safely
+Each page folder contains \`index.html\`; this creates a clean directory URL on standard static hosts. If you rename or move a folder, update all links in all pages. Keep the shared asset paths correct for each folder depth.
 
-The email must be valid and monitored. The contact links and contact form use this setting.
-
-The form opens the visitor's email application. It does not deliver messages to a server.
-
-## 3. Set your WhatsApp number
-
-Open assets/js/main.js and set whatsappNumber inside SITE_CONFIG. Use the international number format with country code and digits only. Do not include spaces, plus signs or punctuation. The WhatsApp link appears automatically when the number contains 8 to 15 digits. Test it on a phone before publishing. Leave the value empty to keep the link hidden.
-
-## 4. Change colors
-
-Open assets/css/styles.css and edit the variables near the top inside :root.
-
-- --paper controls the warm page background.
-- --ink controls dark text and dark sections.
-- --lime controls the bright accent.
-- --blue controls links and secondary highlights.
-- --muted controls paragraph text.
-
-Keep contrast strong enough for text to remain readable.
-
-## 5. Replace the sample testimonials
-
-The two testimonial cards contain fictional sample copy and sample identities. They are clearly marked in the website. Replace them with genuine feedback only when you have permission to publish the quote and person's name. Otherwise, remove the testimonial section.
-
-## 6. Update the favicon and search metadata
-
-Replace assets/images/favicon.svg with your own SVG icon. Keep the file path unchanged or update the link in the head of index.html.
-
-In index.html, update the page title, meta description and Open Graph title and description. Use a concise, accurate description of your own business.
-
-## 7. Publish the website
-
-Upload index.html and the complete assets folder to the root of your static hosting space. Keep the folder structure intact. Open the published URL on a phone and desktop and test every navigation item, button, email link and form field.
-
-## 8. Contact form limitations
-
-The current contact form uses a mailto hand-off. A visitor's email application may not be configured, and the website cannot confirm that an email was sent. For reliable form delivery, connect a form provider or your own secure backend and update the form message and privacy information accordingly.
+## 8. Content integrity
+Use genuine company details. Publish only services, qualifications, prices, guarantees and policies that are accurate and current. Use testimonials only with authentic permission-based feedback. Do not invent clients, endorsements, awards or statistics.
