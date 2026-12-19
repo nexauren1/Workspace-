@@ -9,7 +9,7 @@ A polished, single-page corporate website template for small businesses, consult
 - **Dependencies:** None
 - **Build tools:** None
 - **External assets:** None required
-- **Contact form:** Validates fields and prepares an email in the visitor's default email application
+- **Contact:** Configurable email link, optional WhatsApp link and a form that prepares an email in the visitor's default email application
 - **License:** One customized end product; see LICENSE.txt
 
 ## Included sections

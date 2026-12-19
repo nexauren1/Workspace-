@@ -26,9 +26,9 @@ The email must be valid and monitored. The contact links and contact form use th
 
 The form opens the visitor's email application. It does not deliver messages to a server.
 
-## 3. Add a WhatsApp contact link
+## 3. Set your WhatsApp number
 
-The template does not enable a WhatsApp link by default. If you add one, use the international number format with country code and digits only. Do not include spaces, plus signs or punctuation. Test the resulting link on a phone before publishing.
+Open assets/js/main.js and set whatsappNumber inside SITE_CONFIG. Use the international number format with country code and digits only. Do not include spaces, plus signs or punctuation. The WhatsApp link appears automatically when the number contains 8 to 15 digits. Test it on a phone before publishing. Leave the value empty to keep the link hidden.
 
 ## 4. Change colors
 

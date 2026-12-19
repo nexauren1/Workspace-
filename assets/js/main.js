@@ -57,6 +57,14 @@
     });
   }
 
+  const whatsappNumber = String(SITE_CONFIG.whatsappNumber || "").replace(/\D/g, "");
+  if (/^[0-9]{8,15}$/.test(whatsappNumber)) {
+    document.querySelectorAll("[data-whatsapp-link]").forEach((link) => {
+      link.href = "https://wa.me/" + whatsappNumber;
+      link.hidden = false;
+    });
+  }
+
   const contactForm = document.querySelector("[data-contact-form]");
   if (contactForm) {
     contactForm.addEventListener("submit", (event) => {
