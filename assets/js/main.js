@@ -49,7 +49,8 @@
       link.href = "mailto:" + safeEmail;
       if (link.hasAttribute("data-email-link")) link.textContent = safeEmail + " ↗";
     } else {
-      link.href = "#contact";
+      link.removeAttribute("href");
+      link.setAttribute("aria-disabled", "true");
       if (link.hasAttribute("data-email-link")) link.textContent = "Set your contact email before launch";
     }
   });
