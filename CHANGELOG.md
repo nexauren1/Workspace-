@@ -1,9 +1,11 @@
 # Changelog
 
-## 1.0.0 — Initial build
-- Added five responsive pages: Home, About, Services, Pricing and Contact.
-- Added shared navigation, footer and design system.
-- Added mobile navigation and reduced-motion support.
-- Added contact form validation with mailto hand-off and clear disclosure.
-- Added SEO metadata and SVG favicon to each page.
-- Added setup documentation and a plain-language sample license.
+## 1.0.0 — Corporate one-page release
+- Replaced the previous multi-page demo with one complete corporate landing page.
+- Added responsive navigation, service cards, company introduction, differentiators, process, testimonials, FAQ and contact sections.
+- Rebuilt the design system with a self-contained color palette and system-font stack.
+- Removed external font, icon and JavaScript library dependencies.
+- Added accessible navigation controls, visible keyboard focus and reduced-motion support.
+- Added a contact form that prepares an email without claiming server-side delivery.
+- Added setup and customization documentation plus a single-project license.
+- Prepared the template for a lightweight customer ZIP package.

@@ -1,36 +1,36 @@
-NEXAUREN — NEXABIZ TEMPLATE LICENSE
+RESPONSIVE CORPORATE WEBSITE TEMPLATE — SINGLE PROJECT LICENSE
 Version 1.0.0
 
-This license applies to the NexaBiz website template files supplied by Nexauren ("Template").
+This license applies to the website template files supplied with this product ("Template").
 
 1. PERMITTED USE
-After purchasing or otherwise receiving a valid license, the licensee may:
-- Use the Template for one personal or commercial end product.
-- Customize, modify and combine the Template with their own content.
-- Use the customized end product for their own business or for one client project.
+After purchasing a valid license, the licensee may:
+- Use the Template to create one personal or commercial end product.
+- Customize, modify and combine the Template with their own text, branding, images and other content.
 - Publish the customized end product on one production website.
+- Use the customized end product for their own business or for one client project.
 
 2. RESTRICTIONS
 The licensee may not:
 - Resell, sublicense, share, redistribute or publicly make available the Template source files as a standalone product.
 - Claim authorship of the original Template.
-- Include the unmodified Template in a competing template, theme, UI kit or stock-asset product.
-- Share the purchased download with other people who have not obtained their own license.
+- Include the Template, modified or unmodified, in another template, theme, UI kit or stock-asset product intended for redistribution.
+- Share the purchased download with people who have not obtained their own license.
 - Use the Template or its contents for unlawful, misleading or infringing purposes.
 
 3. THIRD-PARTY MATERIALS
-The supplied version is designed to avoid bundled stock photography, paid icon packs and third-party JavaScript libraries. The optional Google Fonts import is served by Google and is subject to Google's applicable terms. Any material added by the licensee must be used under its own applicable license.
+The supplied version is designed to avoid bundled stock photography, paid icon packs and third-party JavaScript libraries. The visual assets are original SVG and CSS artwork included in the package. Any material added by the licensee must be used under its own applicable license.
 
 4. OWNERSHIP
-The Template remains the intellectual property of Nexauren. This license grants usage rights; it does not transfer ownership or copyright.
+The Template remains the intellectual property of its original author. This license grants usage rights and does not transfer copyright or ownership.
 
 5. NO WARRANTY
-The Template is provided "as is", without a guarantee that it will suit every project, browser, hosting environment or business purpose. The licensee is responsible for testing and adapting the end product before launch.
+The Template is provided "as is", without a guarantee that it will suit every project, browser, hosting environment or business purpose. The licensee is responsible for testing and adapting the customized end product before launch.
 
 6. SUPPORT AND UPDATES
-Updates and support are provided only when expressly stated on the product sales page. No ongoing maintenance is implied by this license.
+Support and updates are provided only when expressly stated on the product sales page. No ongoing maintenance is implied.
 
 7. QUESTIONS
-For licensing questions, contact the seller through the official Nexauren marketplace.
+For licensing questions, contact the seller through the marketplace where the Template was purchased.
 
-This document is a plain-language product license, not individualized legal advice. The seller should obtain appropriate review before commercial distribution.
+This plain-language license is a product template and is not individualized legal advice.

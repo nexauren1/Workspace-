@@ -1,4 +1,4 @@
-name: Deploy NexaBiz to GitHub Pages
+name: Deploy corporate template preview
 
 on:
   push:
@@ -19,7 +19,7 @@ jobs:
   deploy:
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: \${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -30,11 +30,11 @@ jobs:
         with:
           enablement: true
 
-      - name: Upload website files
+      - name: Upload preview files
         uses: actions/upload-pages-artifact@v4
         with:
           path: .
 
-      - name: Deploy website
+      - name: Deploy preview
         id: deployment
         uses: actions/deploy-pages@v4
