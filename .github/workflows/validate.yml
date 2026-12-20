@@ -1,4 +1,4 @@
-name: Validate and package Core UI
+name: Validate and package LaunchKit
 on:
   push:
     branches: [main]
@@ -18,17 +18,17 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - name: Validate pages, metadata and local links
+      - name: Validate page metadata, links and snippet manifest
         run: python .github/scripts/validate_site.py
       - name: Check JavaScript syntax
-        run: node --check src/core-ui.js && node --check assets/js/docs.js
+        run: node --check assets/js/library.js
       - name: Build customer ZIP
         run: |
           mkdir -p dist
-          zip -qr dist/Core-UI-Components-Kit.zip . -x ".git/*" ".github/*" "dist/*" "sitemap.xml" "robots.txt"
+          zip -qr dist/LaunchKit-Landing-Page-Sections-Library.zip . -x ".git/*" ".github/*" "dist/*" "sitemap.xml" "robots.txt"
       - uses: actions/upload-artifact@v4
         with:
-          name: core-ui-payhip-package
-          path: dist/Core-UI-Components-Kit.zip
+          name: launchkit-payhip-package
+          path: dist/LaunchKit-Landing-Page-Sections-Library.zip
           if-no-files-found: error
           retention-days: 30

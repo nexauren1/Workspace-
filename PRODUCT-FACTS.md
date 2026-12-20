@@ -1,21 +1,21 @@
-# Product facts — Core UI
+# Product facts — LaunchKit
 
-- Product type: HTML/CSS/JavaScript UI component library.
-- Version: 1.0.0.
-- Category: UI Kits & Components.
-- Suggested launch price: US$12.00; this is a seller decision, not a market guarantee.
+- Product: Landing Page Sections Library
+- Version: 1.0.0
+- Category: UI Kits & Components
+- Suggested launch price: US$15.00 (seller pricing choice, not a market guarantee)
 
 ## Included
-Design tokens and component stylesheet; optional dependency-free JavaScript helpers; documentation by category; quick-start, customization and component reference; responsive analytics dashboard example with fictional data; favicon, social preview SVG, 404 page and license.
+- 33 individual HTML snippets in 11 categories.
+- Searchable, filterable section library.
+- Live isolated previews, view-source and copy-HTML controls.
+- Responsive shared CSS with editable variables.
+- Complete sample startup landing page composition.
+- Quick-start and customization guides.
+- SVG favicon, social preview artwork and single-project license.
 
-## Component coverage
-Buttons and variants; cards; form fields, selects and textareas; checkboxes, radio buttons and switches; badges; alerts; breadcrumbs; tabs; dropdown menus; pagination; dialogs; toast notifications; tooltips; tables; statistics; progress indicators; avatars; skeleton loading; empty states; accordions.
+## Technical scope
+HTML5, CSS3 and vanilla JavaScript. No framework, package manager or build step. FAQ patterns use native details/summary. The preview uses a local JSON manifest and local snippet files.
 
-## Technical facts and limits
-- HTML5, CSS3 and vanilla JavaScript.
-- No framework, package manager or runtime dependency.
-- Light and dark token themes.
-- No network requests, analytics, authentication, backend, API, database, payment processing or form submission.
-- Browser storage is used only to remember selected theme where available.
-- Example dashboard data is fictional.
-- Buyers must connect their own business logic and test the customized implementation in target browsers.
+## Limitations
+This is a section library, not a complete website template. No CMS, backend, database, authentication, payments, hosted form submissions, analytics or hosting. Newsletter form is visual only. Example company names, quotations, pricing and metrics are fictional. All placeholder links must be replaced.

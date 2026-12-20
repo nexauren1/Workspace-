@@ -1,32 +1,27 @@
-# Core UI — Web Component Library
+# LaunchKit — Landing Page Sections Library
 
-Core UI is a lightweight, dependency-free front-end component library for modern web products. It includes reusable CSS components, design tokens, small vanilla JavaScript helpers, documentation and a responsive dashboard example.
+LaunchKit contains **33 responsive landing page sections across 11 categories**, with live previews, searchable filters, copy-ready HTML snippets, one shared CSS stylesheet, documentation and a complete sample startup landing page.
+
+## Categories
+Navigation (3), Hero (4), Social Proof (3), Features (4), Metrics (3), Process (2), Testimonials (3), Pricing (3), FAQ (2), CTA (3) and Footers (3).
 
 ## Quick start
-
-Copy the `src/` directory into your project and include:
-
-```html
-<link rel="stylesheet" href="src/core-ui.css">
-<script defer src="src/core-ui.js"></script>
-```
-
-Keep `tokens.css` beside `core-ui.css`; the latter imports it with a relative path. No package manager, bundler or runtime dependency is required.
+1. Copy the `snippets/` folder and `assets/css/launchkit-sections.css`.
+2. Include `<link rel="stylesheet" href="assets/css/launchkit-sections.css">` in your page head.
+3. Copy a section from the interactive library or its snippet file.
+4. Paste it into your page body and replace sample content and placeholder links.
 
 ## Included
-
-- Design tokens for color, typography, spacing, radius, borders and elevation.
-- Buttons, cards, badges, alerts, avatars, progress indicators and empty states.
-- Text inputs, selects, textareas, checkboxes, radio buttons and switches.
-- Tabs, breadcrumbs, dropdown menus, pagination and mobile menu helper.
-- Native dialog triggers, toast notifications, tooltips and accordions.
-- Data tables, statistic cards and loading skeletons.
-- Light and dark themes, docs and responsive analytics dashboard example.
+- 33 individual HTML section snippets.
+- Live preview gallery with search and category filters.
+- View-source and copy-HTML controls.
+- Shared responsive CSS and editable visual variables.
+- Complete sample startup landing page.
+- Quick-start and customization guides.
+- Favicon, social preview and single-project license.
 
 ## Technical scope
+HTML5 and CSS3. No framework, package manager or build step is required. Native `details/summary` is used for FAQ. The library preview uses a small vanilla JavaScript file for search, filtering and copy controls.
 
-HTML5, CSS3 and vanilla JavaScript. The helper script provides theme persistence, tabs with arrow-key navigation, native dialog triggers, toasts, mobile menu toggles and copy helpers. It makes no network requests and collects no analytics.
-
-This is a front-end kit, not a backend or complete application. It does not include authentication, APIs, databases, payment processing, analytics collection, form submission, CMS features or hosting. Example metrics are fictional.
-
-See `docs/` for setup and customization guides.
+## Important limitations
+LaunchKit is a front-end section library, not a complete website template or backend. It does not include CMS, authentication, APIs, database, payment processing, hosted form handling, analytics or hosting. Newsletter form examples are visual only. All sample names, quotes, metrics, prices and placeholder links must be replaced before production use.

@@ -1,4 +1,4 @@
-name: Deploy Core UI preview
+name: Deploy LaunchKit preview
 on:
   push:
     branches: [main]

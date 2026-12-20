@@ -1,0 +1,233 @@
+[
+  {
+    "id": "nav-minimal",
+    "category": "Navigation",
+    "title": "Minimal product navigation",
+    "description": "Clean links and a single clear action.",
+    "path": "snippets/navigation/nav-minimal.html"
+  },
+  {
+    "id": "nav-dark",
+    "category": "Navigation",
+    "title": "Dark navigation bar",
+    "description": "A high-contrast header for technology products.",
+    "path": "snippets/navigation/nav-dark.html"
+  },
+  {
+    "id": "nav-centered",
+    "category": "Navigation",
+    "title": "Centered editorial navigation",
+    "description": "Centered wordmark with balanced link groups.",
+    "path": "snippets/navigation/nav-centered.html"
+  },
+  {
+    "id": "hero-center",
+    "category": "Hero",
+    "title": "Centered statement hero",
+    "description": "Strong headline, short paragraph and paired actions.",
+    "path": "snippets/hero/hero-center.html"
+  },
+  {
+    "id": "hero-split",
+    "category": "Hero",
+    "title": "Split copy and visual hero",
+    "description": "Two-column hero with a product-style visual.",
+    "path": "snippets/hero/hero-split.html"
+  },
+  {
+    "id": "hero-product",
+    "category": "Hero",
+    "title": "Product spotlight hero",
+    "description": "Visual-led introduction with a dashboard mockup.",
+    "path": "snippets/hero/hero-product.html"
+  },
+  {
+    "id": "hero-dashboard",
+    "category": "Hero",
+    "title": "Dashboard preview hero",
+    "description": "SaaS headline with KPI preview below.",
+    "path": "snippets/hero/hero-dashboard.html"
+  },
+  {
+    "id": "proof-logos",
+    "category": "Social Proof",
+    "title": "Customer logo cloud",
+    "description": "Quiet logo row for customer or partner credibility.",
+    "path": "snippets/social-proof/proof-logos.html"
+  },
+  {
+    "id": "proof-stats",
+    "category": "Social Proof",
+    "title": "Proof with metrics",
+    "description": "Three measurable proof points in a structured band.",
+    "path": "snippets/social-proof/proof-stats.html"
+  },
+  {
+    "id": "proof-quote",
+    "category": "Social Proof",
+    "title": "Customer quote strip",
+    "description": "A compact testimonial with person attribution.",
+    "path": "snippets/social-proof/proof-quote.html"
+  },
+  {
+    "id": "features-grid",
+    "category": "Features",
+    "title": "Three-column feature grid",
+    "description": "Three concise feature cards with clear benefits.",
+    "path": "snippets/features/features-grid.html"
+  },
+  {
+    "id": "features-bento",
+    "category": "Features",
+    "title": "Bento feature layout",
+    "description": "Asymmetric cards for a broader feature story.",
+    "path": "snippets/features/features-bento.html"
+  },
+  {
+    "id": "features-alternating",
+    "category": "Features",
+    "title": "Alternating feature rows",
+    "description": "Two storytelling rows with visual panels.",
+    "path": "snippets/features/features-alternating.html"
+  },
+  {
+    "id": "features-list",
+    "category": "Features",
+    "title": "Icon-led feature list",
+    "description": "Compact benefits list for a product overview.",
+    "path": "snippets/features/features-list.html"
+  },
+  {
+    "id": "metrics-row",
+    "category": "Metrics",
+    "title": "Inline metric row",
+    "description": "Three large numbers with supporting context.",
+    "path": "snippets/metrics/metrics-row.html"
+  },
+  {
+    "id": "metrics-cards",
+    "category": "Metrics",
+    "title": "Metric cards",
+    "description": "Three metric tiles with trend labels.",
+    "path": "snippets/metrics/metrics-cards.html"
+  },
+  {
+    "id": "metrics-dark",
+    "category": "Metrics",
+    "title": "Dark impact statement",
+    "description": "High-contrast proof section for a visual pause.",
+    "path": "snippets/metrics/metrics-dark.html"
+  },
+  {
+    "id": "process-steps",
+    "category": "Process",
+    "title": "Three-step process",
+    "description": "A numbered sequence to explain how the product works.",
+    "path": "snippets/process/process-steps.html"
+  },
+  {
+    "id": "process-timeline",
+    "category": "Process",
+    "title": "Milestone timeline",
+    "description": "Three milestones for onboarding or implementation.",
+    "path": "snippets/process/process-timeline.html"
+  },
+  {
+    "id": "testimonial-featured",
+    "category": "Testimonials",
+    "title": "Featured customer story",
+    "description": "A large quote with a clear customer attribution.",
+    "path": "snippets/testimonials/testimonial-featured.html"
+  },
+  {
+    "id": "testimonial-grid",
+    "category": "Testimonials",
+    "title": "Testimonial cards",
+    "description": "Three concise testimonial cards.",
+    "path": "snippets/testimonials/testimonial-grid.html"
+  },
+  {
+    "id": "testimonial-dark",
+    "category": "Testimonials",
+    "title": "Dark quote feature",
+    "description": "A bold statement quote for a dark brand section.",
+    "path": "snippets/testimonials/testimonial-dark.html"
+  },
+  {
+    "id": "pricing-two",
+    "category": "Pricing",
+    "title": "Two-plan pricing",
+    "description": "Two clear tiers for a simple buying decision.",
+    "path": "snippets/pricing/pricing-two.html"
+  },
+  {
+    "id": "pricing-three",
+    "category": "Pricing",
+    "title": "Three-tier pricing",
+    "description": "Three balanced plans for a growing product.",
+    "path": "snippets/pricing/pricing-three.html"
+  },
+  {
+    "id": "pricing-compare",
+    "category": "Pricing",
+    "title": "Feature comparison table",
+    "description": "A structured table for plan-by-plan comparison.",
+    "path": "snippets/pricing/pricing-compare.html"
+  },
+  {
+    "id": "faq-accordion",
+    "category": "FAQ",
+    "title": "Accordion FAQ",
+    "description": "Native disclosure rows that work without JavaScript.",
+    "path": "snippets/faq/faq-accordion.html"
+  },
+  {
+    "id": "faq-columns",
+    "category": "FAQ",
+    "title": "Two-column FAQ",
+    "description": "Compact questions and answers for product pages.",
+    "path": "snippets/faq/faq-columns.html"
+  },
+  {
+    "id": "cta-gradient",
+    "category": "CTA",
+    "title": "Dark closing CTA",
+    "description": "High-contrast CTA for a strong final conversion moment.",
+    "path": "snippets/cta/cta-gradient.html"
+  },
+  {
+    "id": "cta-centered",
+    "category": "CTA",
+    "title": "Centered CTA card",
+    "description": "A focused centered invitation for a landing page.",
+    "path": "snippets/cta/cta-centered.html"
+  },
+  {
+    "id": "cta-split",
+    "category": "CTA",
+    "title": "Split sales CTA",
+    "description": "A two-column CTA for products with a sales conversation.",
+    "path": "snippets/cta/cta-split.html"
+  },
+  {
+    "id": "footer-columns",
+    "category": "Footers",
+    "title": "Multi-column footer",
+    "description": "Brand statement, navigation groups and legal links.",
+    "path": "snippets/footers/footer-columns.html"
+  },
+  {
+    "id": "footer-minimal",
+    "category": "Footers",
+    "title": "Minimal footer",
+    "description": "A small footer for focused, single-purpose pages.",
+    "path": "snippets/footers/footer-minimal.html"
+  },
+  {
+    "id": "footer-newsletter",
+    "category": "Footers",
+    "title": "Newsletter footer",
+    "description": "Email capture visual with clear form scope disclaimer.",
+    "path": "snippets/footers/footer-newsletter.html"
+  }
+]

@@ -1,12 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://nexauren1.github.io/Workspace-/</loc></url>
+<url><loc>https://nexauren1.github.io/Workspace-/library/</loc></url>
+<url><loc>https://nexauren1.github.io/Workspace-/examples/startup-landing/</loc></url>
 <url><loc>https://nexauren1.github.io/Workspace-/docs/</loc></url>
-<url><loc>https://nexauren1.github.io/Workspace-/docs/foundations/</loc></url>
-<url><loc>https://nexauren1.github.io/Workspace-/docs/components/</loc></url>
-<url><loc>https://nexauren1.github.io/Workspace-/docs/forms/</loc></url>
-<url><loc>https://nexauren1.github.io/Workspace-/docs/navigation/</loc></url>
-<url><loc>https://nexauren1.github.io/Workspace-/docs/feedback/</loc></url>
-<url><loc>https://nexauren1.github.io/Workspace-/docs/data-display/</loc></url>
-<url><loc>https://nexauren1.github.io/Workspace-/examples/analytics-dashboard/</loc></url>
+<url><loc>https://nexauren1.github.io/Workspace-/docs/quick-start.html</loc></url>
+<url><loc>https://nexauren1.github.io/Workspace-/docs/customization.html</loc></url>
 </urlset>

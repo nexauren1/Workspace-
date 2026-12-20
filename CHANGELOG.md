@@ -1,10 +1,7 @@
 # Changelog
 
 ## 1.0.0
-- Replaced the previous Morrow storefront project with the independent Core UI component library.
-- Added design tokens with light and dark themes.
-- Added reusable buttons, cards, forms, navigation, feedback and data-display patterns.
-- Added optional vanilla JavaScript interaction helpers.
-- Added component documentation, quick-start and customization guides.
-- Added a responsive analytics dashboard example with fictional data.
-- Added product facts, license, 404 page, sitemap, robots file and social preview artwork.
+- Replaced Core UI with LaunchKit Landing Page Sections Library.
+- Added 33 responsive HTML sections across 11 categories.
+- Added searchable live previews, view-source and copy-HTML controls.
+- Added shared responsive styles, a complete sample landing page and documentation.

@@ -1,22 +1,22 @@
-CORE UI — SINGLE-PROJECT LICENSE
+LAUNCHKIT — SINGLE-PROJECT LICENSE
 Version 1.0.0
 
 PERMITTED
-1. Use the included source files in one personal or commercial website or application project.
-2. Modify the source files for that project.
-3. Deploy the resulting project for yourself or one client.
-4. Include integrated portions of the kit inside the final project delivered to a client.
+1. Use the included snippets and styles in one personal or commercial website/application project.
+2. Modify the source for that project.
+3. Deploy the result for yourself or one client.
+4. Deliver the integrated final project to that client.
 
 NOT PERMITTED
 1. Resell, sublicense, redistribute or share the original source files as a standalone product.
-2. Publish the source files as a competing UI kit, template or component library.
-3. Make the original files publicly available in a repository or download directory.
-4. Use the kit to create a product whose primary purpose is to redistribute the included components.
+2. Publish the original snippets or library in a public repository or downloadable resource.
+3. Create a competing section library or template product from the included source files.
+4. Share the purchased package with other users outside the licensed project.
 
 OWNERSHIP
-The original Core UI source files remain the property of their author. This license grants usage rights and does not transfer ownership.
+The original LaunchKit source remains the property of its author. This license grants usage rights and does not transfer ownership.
 
 DISCLAIMER
-The software is provided "as is", without warranty of any kind. The purchaser is responsible for reviewing, adapting, testing and maintaining the code in their own project.
+The software is provided "as is", without warranty of any kind. The purchaser is responsible for reviewing, adapting, testing and maintaining the code.
 
 This is a standard single-project license, not legal advice.
