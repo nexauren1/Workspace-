@@ -32,4 +32,4 @@ OrbitDesk is fictional. Dashboard values are sample data. Pricing values and bil
 Never publish fictional customers, testimonials, logos, certifications, security controls or product results as real facts.
 
 ## Safe sales wording
-“Premium responsive 12-page HTML website template for SaaS and technology brands, with a custom dark interface, product dashboard preview, pricing page with working billing toggle, integrations and use-case layouts, FAQ, contact page and setup documentation. Built with HTML, CSS and vanilla JavaScript.”
+“Premium responsive 13-page HTML website template for SaaS and technology brands, with a custom dark interface, product dashboard preview, pricing page with working billing toggle, integrations and use-case layouts, FAQ, contact page and setup documentation. Built with HTML, CSS and vanilla JavaScript.”
