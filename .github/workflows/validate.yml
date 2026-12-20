@@ -25,7 +25,7 @@ jobs:
       - name: Build customer ZIP
         run: |
           mkdir -p dist
-          zip -qr dist/Core-UI-Components-Kit.zip . -x ".git/*" ".github/*" "dist/*"
+          zip -qr dist/Core-UI-Components-Kit.zip . -x ".git/*" ".github/*" "dist/*" "sitemap.xml" "robots.txt"
       - uses: actions/upload-artifact@v4
         with:
           name: core-ui-payhip-package
