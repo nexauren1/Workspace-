@@ -2,6 +2,8 @@ name: Validate and package Morrow
 on:
   push:
     branches: [develop-ecommerce, main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
