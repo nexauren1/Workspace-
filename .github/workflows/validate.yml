@@ -1,0 +1,39 @@
+name: Validate and package Morrow
+on:
+  push:
+    branches: [develop-ecommerce, main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Audit HTML, metadata and local links
+        run: python3 .github/scripts/validate_site.py
+      - name: Check JavaScript syntax
+        run: node --check assets/js/store.js
+      - name: Build customer ZIP
+        run: |
+          zip -r Morrow-Ecommerce-Website-Template.zip \
+            index.html 404.html shop collections products about journal contact faq \
+            shipping-returns cart checkout order-confirmation assets docs README.md \
+            PRODUCT-FACTS.md LICENSE.txt
+      - name: Upload Payhip package
+        uses: actions/upload-artifact@v4
+        with:
+          name: morrow-payhip-package
+          path: Morrow-Ecommerce-Website-Template.zip
+          if-no-files-found: error
