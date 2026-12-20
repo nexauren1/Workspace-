@@ -1,12 +1,15 @@
-# Morrow — Quick Start
+# Quick start
 
-1. Extract the complete ZIP and keep its folder structure intact.
-2. Open `index.html` in a browser to preview the home page.
-3. Explore Shop, product detail pages, Bag and the demo checkout.
-4. Replace the Morrow brand, fictional product copy, prices, images and sample policies before publishing.
-5. Set a real contact email in `assets/js/store.js`.
-6. Upload the full folder structure to a static host.
+1. Copy `src/tokens.css`, `src/core-ui.css` and `src/core-ui.js` into your project.
+2. Link the stylesheet in the document head.
+3. Load the script with `defer` before the closing body tag.
+4. Compose semantic HTML elements with the documented `cu-` classes.
 
-Morrow uses plain HTML, CSS and vanilla JavaScript. No package manager or build process is required.
+```html
+<link rel="stylesheet" href="src/core-ui.css">
+<script defer src="src/core-ui.js"></script>
+<button class="cu-btn">Save changes</button>
+<button class="cu-btn cu-btn--secondary">Cancel</button>
+```
 
-**Important:** the bag is stored in localStorage in the visitor's browser. Checkout is a visual demonstration only. No payment provider, database, inventory system or real order processing is included.
+Keep `tokens.css` beside `core-ui.css`; no build step is required.

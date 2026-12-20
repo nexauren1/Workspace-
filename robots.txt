@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nexauren1.github.io/Workspace-/sitemap.xml

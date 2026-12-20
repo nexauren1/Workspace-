@@ -1,0 +1,15 @@
+/* Core UI v1.0.0. Dependency-free helpers. No analytics or network requests. */
+(()=>{"use strict";const root=document.documentElement,store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
+const theme=t=>{const v=t==="dark"?"dark":"light";root.dataset.theme=v;store.set("core-ui-theme",v);document.querySelectorAll("[data-cu-theme-toggle]").forEach(b=>{b.setAttribute("aria-pressed",String(v==="dark"));b.setAttribute("aria-label",v==="dark"?"Switch to light theme":"Switch to dark theme")})};
+const saved=store.get("core-ui-theme");if(saved==="dark"||saved==="light")theme(saved);
+document.addEventListener("click",e=>{const t=e.target.closest("[data-cu-theme-toggle]");if(t)theme(root.dataset.theme==="dark"?"light":"dark");
+const m=e.target.closest("[data-cu-menu-toggle]");if(m){const el=document.querySelector(m.getAttribute("data-cu-menu-toggle"));if(el){const open=m.getAttribute("aria-expanded")==="true";m.setAttribute("aria-expanded",String(!open));el.hidden=open}}
+const tab=e.target.closest('[data-cu-tabs] [role="tab"]');if(tab){const box=tab.closest("[data-cu-tabs]"),tabs=[...box.querySelectorAll('[role="tab"]')],panels=[...box.parentElement.querySelectorAll("[data-cu-tab-panel]")],i=tabs.indexOf(tab);tabs.forEach((x,n)=>{x.setAttribute("aria-selected",String(n===i));x.tabIndex=n===i?0:-1});panels.forEach((x,n)=>x.hidden=n!==i)}
+const o=e.target.closest("[data-cu-dialog-open]");if(o){const d=document.querySelector(o.getAttribute("data-cu-dialog-open"));if(d?.showModal)d.showModal()}
+const c=e.target.closest("[data-cu-dialog-close]");if(c)c.closest("dialog")?.close();
+const toast=e.target.closest("[data-cu-toast-trigger]");if(toast){const region=document.querySelector("[data-cu-toast-region]");if(region){const node=document.createElement("div");node.className="cu-toast";node.setAttribute("role","status");node.textContent=toast.getAttribute("data-cu-toast-message")||"Your changes have been saved.";region.append(node);setTimeout(()=>node.remove(),3200)}}
+const cp=e.target.closest("[data-cu-copy]");if(cp){const target=document.querySelector(cp.getAttribute("data-cu-copy"));if(target&&navigator.clipboard?.writeText){const old=cp.textContent;navigator.clipboard.writeText(target.innerText||target.textContent||"").then(()=>{cp.textContent="Copied";setTimeout(()=>cp.textContent=old,1200)}).catch(()=>cp.textContent="Copy unavailable")}}
+});
+document.addEventListener("keydown",e=>{const tab=e.target.closest?.('[data-cu-tabs] [role="tab"]');if(!tab||!["ArrowRight","ArrowLeft","Home","End"].includes(e.key))return;const tabs=[...tab.closest("[data-cu-tabs]").querySelectorAll('[role="tab"]')],i=tabs.indexOf(tab);let n=i;if(e.key==="ArrowRight")n=(i+1)%tabs.length;if(e.key==="ArrowLeft")n=(i-1+tabs.length)%tabs.length;if(e.key==="Home")n=0;if(e.key==="End")n=tabs.length-1;e.preventDefault();tabs[n].focus();tabs[n].click()});
+document.querySelectorAll("[data-cu-year]").forEach(n=>n.textContent=String(new Date().getFullYear()));
+})();

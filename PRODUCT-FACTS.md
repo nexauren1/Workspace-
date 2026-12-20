@@ -1,26 +1,21 @@
-# Product Facts — Morrow
+# Product facts — Core UI
+
+- Product type: HTML/CSS/JavaScript UI component library.
+- Version: 1.0.0.
+- Category: UI Kits & Components.
+- Suggested launch price: US$12.00; this is a seller decision, not a market guarantee.
 
 ## Included
-- 15 independent HTML pages with folder-based URLs.
-- Responsive editorial storefront with shared navigation and footer.
-- Searchable, filterable and sortable sample catalog.
-- Three individual sample product pages with selectable finish options.
-- Original local SVG product illustrations and social preview.
-- Browser shopping bag with add, remove and quantity controls.
-- localStorage persistence and front-end MORROW10 demo coupon.
-- Cart and checkout totals; demonstration checkout and confirmation pages.
-- Contact form email-app handoff after configuration.
-- Unique SEO title and meta description for each page.
-- Keyboard skip link, visible focus, native FAQ disclosures and reduced-motion support.
-- Quick-start, customization and single-site license documentation.
+Design tokens and component stylesheet; optional dependency-free JavaScript helpers; documentation by category; quick-start, customization and component reference; responsive analytics dashboard example with fictional data; favicon, social preview SVG, 404 page and license.
 
-## Not included
-No payment processing, Shopify, Stripe, PayPal, real order submission, customer accounts, database, inventory system, server-side coupon validation, email service, newsletter, analytics, CMS, hosting, domain or maintenance.
+## Component coverage
+Buttons and variants; cards; form fields, selects and textareas; checkboxes, radio buttons and switches; badges; alerts; breadcrumbs; tabs; dropdown menus; pagination; dialogs; toast notifications; tooltips; tables; statistics; progress indicators; avatars; skeleton loading; empty states; accordions.
 
-## Fictional demo content
-Morrow is a fictional brand. Solis Table Lamp, Arc Desk Tray and Tide Glass Set are illustrative products. Prices, variants, descriptions, specifications and images are sample content. Shipping and returns is a layout for the store owner to replace, not a verified policy.
-
-## Accurate sales wording
-"Premium responsive 15-page e-commerce website template for independent product brands, featuring a searchable shop, category filters, product pages, collections, browser-based shopping bag, demo coupon, checkout preview and setup documentation. Built with HTML, CSS and vanilla JavaScript."
-
-Do not describe it as a live online store or claim real payment processing, order management, accounts or inventory.
+## Technical facts and limits
+- HTML5, CSS3 and vanilla JavaScript.
+- No framework, package manager or runtime dependency.
+- Light and dark token themes.
+- No network requests, analytics, authentication, backend, API, database, payment processing or form submission.
+- Browser storage is used only to remember selected theme where available.
+- Example dashboard data is fictional.
+- Buyers must connect their own business logic and test the customized implementation in target browsers.

@@ -1,16 +1,22 @@
-MORROW — PREMIUM E-COMMERCE WEBSITE TEMPLATE
-STANDARD SINGLE-SITE LICENSE · VERSION 1.0.0
+CORE UI — SINGLE-PROJECT LICENSE
+Version 1.0.0
 
-A valid purchase grants one licensee a non-exclusive, non-transferable right to use and customize Morrow for one business website or one client project, publish that customized website on one production domain, and make reasonable backups for the same project.
+PERMITTED
+1. Use the included source files in one personal or commercial website or application project.
+2. Modify the source files for that project.
+3. Deploy the resulting project for yourself or one client.
+4. Include integrated portions of the kit inside the final project delivered to a client.
 
-A separate license is required for another unrelated business or client project.
+NOT PERMITTED
+1. Resell, sublicense, redistribute or share the original source files as a standalone product.
+2. Publish the source files as a competing UI kit, template or component library.
+3. Make the original files publicly available in a repository or download directory.
+4. Use the kit to create a product whose primary purpose is to redistribute the included components.
 
-The licensee may not resell, sublicense, share, publish or redistribute the template files as a standalone product; include substantially unchanged files in another product for redistribution; publish the source as a competing template or UI kit; claim authorship of the original Morrow template; or share the purchase with unlicensed users.
+OWNERSHIP
+The original Core UI source files remain the property of their author. This license grants usage rights and does not transfer ownership.
 
-The template and original demo assets remain the intellectual property of their author. This license grants usage rights only and does not transfer ownership.
+DISCLAIMER
+The software is provided "as is", without warranty of any kind. The purchaser is responsible for reviewing, adapting, testing and maintaining the code in their own project.
 
-Morrow is a static website template. Its cart and checkout are front-end demonstrations. No payment, order, inventory, account, database, email delivery or server function is provided.
-
-The template is supplied "as is" without guarantees of commercial results, uninterrupted operation, compatibility with every host or fitness for a particular purpose. The licensee is responsible for testing, securing and maintaining the customized website; replacing all sample content; checking applicable laws; and obtaining rights to any additional content or assets.
-
-By using the template, the licensee agrees to these terms.
+This is a standard single-project license, not legal advice.
