@@ -1,35 +1,45 @@
 NORTHLINE — MULTI-PAGE WEBSITE TEMPLATE
-SINGLE-SITE PRODUCT LICENSE
+STANDARD SINGLE-SITE LICENSE
 Version 1.1.0
 
-This license text is intended to accompany a valid purchase of the Northline template package. The GitHub preview repository is public; access to that repository is not proof of purchase and does not create an exclusive or private download.
+This license applies to a valid purchase of the Northline website template from the authorized seller. Please read it before using the files.
 
 1. PERMITTED USE
-After purchasing a valid license from the authorized seller, the licensee may:
-- Use the template to create one customized website for one business or one client project.
+
+One valid purchase grants one licensee a non-exclusive, non-transferable right to:
+- Use and customize the template to create one website for one business or one client project.
 - Edit, adapt and combine the template with the licensee's own text, branding, images and other content.
-- Publish the customized end product on one production website.
-- Make reasonable backup copies for the same project.
+- Publish that customized website on one production domain.
+- Make reasonable backup copies for that same website project.
+
+If you need to use the template for another unrelated business or client project, obtain another license.
 
 2. RESTRICTIONS
+
 The licensee may not:
-- Resell, sublicense, share or redistribute the template files as a standalone product.
-- Publish the template source files as a competing template, theme, UI kit or stock-asset product.
-- Claim authorship of the original template.
-- Share a purchased customer download with people who have not obtained their own license.
+- Resell, sublicense, share, publish or redistribute the template files as a standalone product.
+- Include the template, or substantially unchanged parts of it, in another product intended for redistribution or resale.
+- Publish the source files as a competing website template, theme, UI kit or stock-asset product.
+- Claim authorship of the original Northline template.
+- Share the purchased download with people who have not obtained their own license.
 - Use the template or its contents for unlawful, misleading or infringing purposes.
 
 3. THIRD-PARTY MATERIALS
-The supplied template uses local HTML, CSS, JavaScript and SVG artwork. No paid stock photos, paid fonts or third-party JavaScript libraries are intentionally bundled. Any assets added by the licensee must be used under their own applicable terms.
+
+The supplied package uses HTML, CSS, vanilla JavaScript and local SVG artwork. No paid stock photos, paid fonts or third-party JavaScript libraries are intentionally included. Any content or assets added by the licensee must be used under their own applicable rights and terms.
 
 4. OWNERSHIP
-The original template remains the intellectual property of its author. This license grants usage rights only; it does not transfer copyright or ownership.
 
-5. LIMITATIONS
-The template is supplied as a static front-end website. It does not include hosting, a domain, a database, a CMS, payments, bookings, analytics, server-side form delivery, ongoing maintenance or a guarantee of search ranking, sales or business results.
+The original template remains the intellectual property of its author. This license grants the usage rights described above; it does not transfer copyright or ownership of the original template.
+
+5. PRODUCT LIMITATIONS
+
+Northline is a static front-end website template. It does not include hosting, a domain, a database, a CMS, online bookings, payment processing, analytics, server-side form delivery, ongoing maintenance or a guarantee of search rankings, sales, leads or business results. The contact form prepares an email in the visitor's email application; it does not send or store submissions on a server.
 
 6. SUPPORT AND UPDATES
-Support, updates and delivery terms apply only when expressly stated on the sales page or in the purchase terms. No ongoing maintenance is implied by this license.
 
-7. NO INDIVIDUALIZED LEGAL ADVICE
+Support, updates and delivery terms apply only when expressly stated on the sales page or in the purchase terms. No ongoing maintenance, customization service or future update is implied by this license.
+
+7. GENERAL
+
 This is plain-language product license text, not individualized legal advice. The seller should review it for the applicable marketplace, jurisdiction and sales model before offering the product.
