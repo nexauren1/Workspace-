@@ -7,7 +7,7 @@
 4. Open the other folders to inspect each independent page.
 
 ## 2. Replace the demo brand and copy
-Search the HTML files for OrbitDesk, orbitdesk and sample text. Replace fictional names, descriptions, feature lists, dashboard data, prices, resource links and calls to action with accurate details about your product. The dashboard is an illustrative UI preview. Its numbers are sample data.
+Search the HTML files for Atlas, OrbitDesk, orbitdesk and sample text. Replace the demo brand names, descriptions, feature lists, dashboard data, prices, resource links and calls to action with accurate details about your product. The dashboard is an illustrative UI preview. Its numbers are sample data.
 
 ## 3. Configure contact email
 Open `assets/js/main.js` and edit the `config` object near the top. Set `contactEmail` to an address that is monitored. The contact form prepares a `mailto:` message. The visitor must send it from their email application. The site does not send or store submissions.
