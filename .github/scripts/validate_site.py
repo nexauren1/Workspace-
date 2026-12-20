@@ -75,7 +75,7 @@ def main():
     if not (ROOT / "index.html").is_file():
         errors.append("missing root index.html")
     if errors:
-        print("ATLAS VALIDATION FAILED")
+        print("MORROW VALIDATION FAILED")
         for error in errors:
             print(f"- {error}")
         return 1
