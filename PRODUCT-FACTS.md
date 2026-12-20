@@ -1,35 +1,26 @@
-# Product Facts — Atlas
-
-This file is the source of truth for product descriptions and sales claims.
+# Product Facts — Morrow
 
 ## Included
-- 13 separate HTML pages with folder-based URLs.
-- Shared responsive header, mobile navigation and footer.
-- Custom dark visual design system and responsive CSS.
-- Original dashboard UI illustration and local SVG artwork.
-- Product, features, integrations, pricing, solutions overview, startup solution, team solution, security, resources, About, FAQ and Contact pages.
-- Page-specific titles, meta descriptions and Open Graph text.
-- Mobile navigation with Escape and outside-click close behavior.
-- Monthly/annual display toggle on the pricing page.
-- Native expandable FAQ sections.
-- Contact form validation and email-app handoff.
-- Keyboard skip link, visible focus states and reduced-motion styling.
-- Quick-start and customization guides.
+- 15 independent HTML pages with folder-based URLs.
+- Responsive editorial storefront with shared navigation and footer.
+- Searchable, filterable and sortable sample catalog.
+- Three individual sample product pages with selectable finish options.
+- Original local SVG product illustrations and social preview.
+- Browser shopping bag with add, remove and quantity controls.
+- localStorage persistence and front-end MORROW10 demo coupon.
+- Cart and checkout totals; demonstration checkout and confirmation pages.
+- Contact form email-app handoff after configuration.
+- Unique SEO title and meta description for each page.
+- Keyboard skip link, visible focus, native FAQ disclosures and reduced-motion support.
+- Quick-start, customization and single-site license documentation.
 
 ## Not included
-- No working SaaS product or dashboard backend.
-- No CMS, database, login, accounts or authentication.
-- No payment checkout or subscription management.
-- No working integrations or connected third-party services.
-- No booking or calendar system.
-- No analytics, tracking, newsletter or marketing automation.
-- No server-side contact form processing or message storage.
-- No hosting, domain, maintenance or SEO ranking guarantee.
+No payment processing, Shopify, Stripe, PayPal, real order submission, customer accounts, database, inventory system, server-side coupon validation, email service, newsletter, analytics, CMS, hosting, domain or maintenance.
 
-## Demo content that must be replaced
-OrbitDesk is fictional. Dashboard values are sample data. Pricing values and billing options are examples only. Integration categories are placeholders, not supported connectors. Security and compliance content is instructional, not a certification or claim about an operating SaaS. Resources and company statements are editable sample content.
+## Fictional demo content
+Morrow is a fictional brand. Solis Table Lamp, Arc Desk Tray and Tide Glass Set are illustrative products. Prices, variants, descriptions, specifications and images are sample content. Shipping and returns is a layout for the store owner to replace, not a verified policy.
 
-Never publish fictional customers, testimonials, logos, certifications, security controls or product results as real facts.
+## Accurate sales wording
+"Premium responsive 15-page e-commerce website template for independent product brands, featuring a searchable shop, category filters, product pages, collections, browser-based shopping bag, demo coupon, checkout preview and setup documentation. Built with HTML, CSS and vanilla JavaScript."
 
-## Safe sales wording
-“Premium responsive 13-page HTML website template for SaaS and technology brands, with a custom dark interface, product dashboard preview, pricing page with working billing toggle, integrations and use-case layouts, FAQ, contact page and setup documentation. Built with HTML, CSS and vanilla JavaScript.”
+Do not describe it as a live online store or claim real payment processing, order management, accounts or inventory.
