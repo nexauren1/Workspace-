@@ -15,7 +15,7 @@
 - `contact/index.html` — contact form and details.
 
 ## 2. Brand and content
-Replace OrbitDesk sample branding, all illustrative copy, dashboard data, prices, plan terms, integration categories, security statements, resource links and calls to action. Do not leave fictional customer or company claims on a live site.
+Replace Atlas and OrbitDesk demo branding, all illustrative copy, dashboard data, prices, plan terms, integration categories, security statements, resource links and calls to action. Do not leave fictional customer or company claims on a live site.
 
 ## 3. Styling
 Edit CSS custom properties at the beginning of `assets/css/styles.css`. Components and responsive breakpoints are organized in the same file. Check text contrast and focus visibility after changing colors.
