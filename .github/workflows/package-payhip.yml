@@ -1,0 +1,47 @@
+name: Build Payhip product ZIP
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/package-payhip.yml"
+      - "README.md"
+      - "LICENSE.txt"
+      - "index.html"
+      - "about/**"
+      - "services/**"
+      - "process/**"
+      - "faq/**"
+      - "contact/**"
+      - "assets/**"
+      - "documentation/**"
+      - "CHANGELOG.md"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out product files
+        uses: actions/checkout@v4
+
+      - name: Build and verify customer ZIP
+        shell: bash
+        run: |
+          mkdir -p release
+          zip -r release/Northline-Website-Template.zip \
+            index.html about services process faq contact assets documentation \
+            README.md LICENSE.txt CHANGELOG.md
+          unzip -t release/Northline-Website-Template.zip
+
+      - name: Upload product package
+        uses: actions/upload-artifact@v4
+        with:
+          name: northline-payhip-package
+          path: release/Northline-Website-Template.zip
+          if-no-files-found: error
+          retention-days: 7
