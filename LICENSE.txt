@@ -1,45 +1,38 @@
-NORTHLINE — MULTI-PAGE WEBSITE TEMPLATE
+ATLAS — SAAS & TECHNOLOGY WEBSITE TEMPLATE
 STANDARD SINGLE-SITE LICENSE
-Version 1.1.0
+Version 1.0.0
 
-This license applies to a valid purchase of the Northline website template from the authorized seller. Please read it before using the files.
+This license applies to a valid purchase of the Atlas website template from the authorized seller.
 
 1. PERMITTED USE
-
 One valid purchase grants one licensee a non-exclusive, non-transferable right to:
-- Use and customize the template to create one website for one business or one client project.
-- Edit, adapt and combine the template with the licensee's own text, branding, images and other content.
+- Use and customize Atlas to create one website for one business or one client project.
+- Edit, adapt and combine the template with the licensee's own copy, brand identity, images and other content.
 - Publish that customized website on one production domain.
 - Make reasonable backup copies for that same website project.
 
-If you need to use the template for another unrelated business or client project, obtain another license.
+A separate license is required for another unrelated business or client project.
 
 2. RESTRICTIONS
-
 The licensee may not:
 - Resell, sublicense, share, publish or redistribute the template files as a standalone product.
 - Include the template, or substantially unchanged parts of it, in another product intended for redistribution or resale.
-- Publish the source files as a competing website template, theme, UI kit or stock-asset product.
-- Claim authorship of the original Northline template.
+- Publish the source files as a competing template, theme, UI kit or stock-asset product.
+- Claim authorship of the original Atlas template.
 - Share the purchased download with people who have not obtained their own license.
 - Use the template or its contents for unlawful, misleading or infringing purposes.
 
 3. THIRD-PARTY MATERIALS
-
-The supplied package uses HTML, CSS, vanilla JavaScript and local SVG artwork. No paid stock photos, paid fonts or third-party JavaScript libraries are intentionally included. Any content or assets added by the licensee must be used under their own applicable rights and terms.
+The package uses HTML, CSS, vanilla JavaScript and local SVG artwork. No paid stock photos, paid fonts or external JavaScript libraries are intentionally included. Any content or assets added by the licensee must be used under their own applicable rights and terms.
 
 4. OWNERSHIP
-
 The original template remains the intellectual property of its author. This license grants the usage rights described above; it does not transfer copyright or ownership of the original template.
 
 5. PRODUCT LIMITATIONS
-
-Northline is a static front-end website template. It does not include hosting, a domain, a database, a CMS, online bookings, payment processing, analytics, server-side form delivery, ongoing maintenance or a guarantee of search rankings, sales, leads or business results. The contact form prepares an email in the visitor's email application; it does not send or store submissions on a server.
+Atlas is a static front-end website template. It does not include hosting, a domain, a database, a CMS, an actual SaaS application, user accounts, authentication, payment processing, bookings, analytics, server-side form delivery, ongoing maintenance or a guarantee of search rankings, sales, leads or business results. The contact form prepares a message in the visitor's email application; it does not send or store submissions on a server.
 
 6. SUPPORT AND UPDATES
-
 Support, updates and delivery terms apply only when expressly stated on the sales page or in the purchase terms. No ongoing maintenance, customization service or future update is implied by this license.
 
 7. GENERAL
-
 This is plain-language product license text, not individualized legal advice. The seller should review it for the applicable marketplace, jurisdiction and sales model before offering the product.

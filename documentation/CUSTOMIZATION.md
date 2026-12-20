@@ -1,37 +1,36 @@
 # Customization Guide
 
-## 1. Replace the fictional identity
-The business name “Northline” and the consulting copy are demonstration content. Replace all brand references, headings, paragraphs, service labels and footer text in the HTML files. Do not leave fictional company claims on a live website.
+## 1. Page map
+- `index.html` — home.
+- `product/index.html` — product overview.
+- `features/index.html` — feature overview.
+- `integrations/index.html` — integration directory layout.
+- `pricing/index.html` — pricing cards and billing toggle.
+- `solutions/startups/index.html` — startup use case.
+- `solutions/teams/index.html` — team use case.
+- `security/index.html` — trust and security content structure.
+- `resources/index.html` — resource hub.
+- `about/index.html` — company story.
+- `faq/index.html` — expandable FAQs.
+- `contact/index.html` — contact form and details.
 
-## 2. Edit each page
-- \`index.html\`: home page.
-- \`about/index.html\`: business introduction and principles.
-- \`services/index.html\`: service overview.
-- \`services/business-strategy/index.html\`: first service detail page.
-- \`services/digital-presence/index.html\`: second service detail page.
-- \`services/operations/index.html\`: third service detail page.
-- \`process/index.html\`: project process.
-- \`faq/index.html\`: common questions.
-- \`contact/index.html\`: contact details and form.
+## 2. Brand and content
+Replace OrbitDesk sample branding, all illustrative copy, dashboard data, prices, plan terms, integration categories, security statements, resource links and calls to action. Do not leave fictional customer or company claims on a live site.
 
-Each HTML page has its own title, meta description and Open Graph tags. Update them individually to match the page content.
+## 3. Styling
+Edit CSS custom properties at the beginning of `assets/css/styles.css`. Components and responsive breakpoints are organized in the same file. Check text contrast and focus visibility after changing colors.
 
-## 3. Configure email
-Open \`assets/js/main.js\` and edit \`SITE_CONFIG.contactEmail\`. Replace the sample address with an inbox you actively monitor. Until you configure a real address, the form will not open a mail draft.
+## 4. Contact details
+Edit the `config` object in `assets/js/main.js`. Set a real contact email. The form only creates a `mailto:` message; it is not a server-side form endpoint.
 
-The form creates a \`mailto:\` link. It does not send messages to a server, save submissions or confirm delivery. For server-side submissions, connect a separate secure form provider or backend and update the interface and privacy disclosures.
+## 5. Pricing toggle
+The pricing page uses `data-monthly` and `data-yearly` attributes on each `data-price` element. Update these values and adjacent period labels to match real commercial terms. The toggle changes displayed text only; it does not charge a customer.
 
-## 4. Configure WhatsApp
-Set \`SITE_CONFIG.whatsappNumber\` in \`assets/js/main.js\` to an international number with country code and digits only. Use 8–15 digits. Leave it empty to keep the WhatsApp link hidden. Test the link on a phone.
+## 6. Integrations and security
+List only integrations that work. Explain supported capabilities, setup and plan limits. On the security page, publish only policies, controls and certifications that are current and verifiable.
 
-## 5. Change colours and layout
-Edit the CSS custom properties in \`assets/css/styles.css\`. Multi-page components and responsive layouts are in \`assets/css/pages.css\`. Check text contrast after changing any colour.
+## 7. SEO metadata
+Update the title, meta description and Open Graph text in the head of every HTML page. Match metadata to the page's actual content.
 
-## 6. Change the favicon
-Replace \`assets/images/favicon.svg\`. Keep the file path or update the favicon link in every HTML page.
-
-## 7. Rename URLs safely
-Each page folder contains \`index.html\`; this creates a clean directory URL on standard static hosts. If you rename or move a folder, update all links in all pages. Keep the shared asset paths correct for each folder depth.
-
-## 8. Content integrity
-Use genuine company details. Publish only services, qualifications, prices, guarantees and policies that are accurate and current. Use testimonials only with authentic permission-based feedback. Do not invent clients, endorsements, awards or statistics.
+## 8. Content quality
+Use real product screenshots, permissioned customer logos, verified testimonials and substantiated outcomes only. Do not add made-up reviews, certifications, customer counts or performance statistics.
