@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0 — Navigation and deployment refinement
+- Added a dedicated Solutions overview page.
+- Added Features to the primary navigation and corrected the Solutions destination.
+- Added automated page metadata, H1 and local-path validation before deployment.
+- Restricted the deployed Pages artifact to the website files, excluding product documentation and repository metadata.
+
 ## 1.0.0 — Atlas initial release
 - Replaced the previous website template with a new SaaS and technology website concept.
 - Added 12 independent HTML pages and dedicated page paths.

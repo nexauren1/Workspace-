@@ -4,7 +4,7 @@
 1. Extract the Atlas ZIP.
 2. Keep the full folder structure intact.
 3. Open `index.html` in a browser.
-4. Open the other folders to inspect each independent page.
+4. Open the other folders to inspect each independent page, including the solutions overview.
 
 ## 2. Replace the demo brand and copy
 Search the HTML files for Atlas, OrbitDesk, orbitdesk and sample text. Replace the demo brand names, descriptions, feature lists, dashboard data, prices, resource links and calls to action with accurate details about your product. The dashboard is an illustrative UI preview. Its numbers are sample data.

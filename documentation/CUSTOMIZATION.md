@@ -6,6 +6,7 @@
 - `features/index.html` — feature overview.
 - `integrations/index.html` — integration directory layout.
 - `pricing/index.html` — pricing cards and billing toggle.
+- `solutions/index.html` — solutions overview.
 - `solutions/startups/index.html` — startup use case.
 - `solutions/teams/index.html` — team use case.
 - `security/index.html` — trust and security content structure.

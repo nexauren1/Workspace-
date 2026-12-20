@@ -3,13 +3,16 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+
 permissions:
   contents: read
   pages: write
   id-token: write
+
 concurrency:
   group: github-pages
   cancel-in-progress: true
+
 jobs:
   deploy:
     environment:
@@ -19,14 +22,30 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+
+      - name: Validate pages, metadata and local links
+        run: |
+          python3 .github/scripts/validate_site.py
+          node --check assets/js/main.js
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
         with:
           enablement: true
+
+      - name: Prepare clean website artifact
+        shell: bash
+        run: |
+          mkdir public
+          cp index.html public/
+          cp -R about assets contact faq features integrations pricing product resources security solutions public/
+          touch public/.nojekyll
+
       - name: Upload preview files
         uses: actions/upload-pages-artifact@v4
         with:
-          path: .
+          path: public
+
       - name: Deploy preview
         id: deployment
         uses: actions/deploy-pages@v4

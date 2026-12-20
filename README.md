@@ -3,6 +3,7 @@
 Atlas is a premium responsive website template for SaaS products, technology startups and software teams. It uses a custom dark interface, gradient accents, product UI visuals and a structured multi-page architecture.
 
 ## Included pages
+- Solutions overview
 - Home
 - Product
 - Features

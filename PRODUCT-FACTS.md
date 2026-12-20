@@ -3,11 +3,11 @@
 This file is the source of truth for product descriptions and sales claims.
 
 ## Included
-- 12 separate HTML pages with folder-based URLs.
+- 13 separate HTML pages with folder-based URLs.
 - Shared responsive header, mobile navigation and footer.
 - Custom dark visual design system and responsive CSS.
 - Original dashboard UI illustration and local SVG artwork.
-- Product, features, integrations, pricing, startup solution, team solution, security, resources, About, FAQ and Contact pages.
+- Product, features, integrations, pricing, solutions overview, startup solution, team solution, security, resources, About, FAQ and Contact pages.
 - Page-specific titles, meta descriptions and Open Graph text.
 - Mobile navigation with Escape and outside-click close behavior.
 - Monthly/annual display toggle on the pricing page.
