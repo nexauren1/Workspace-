@@ -32,7 +32,7 @@ Each page is a separate HTML document in its own folder with a readable URL.
 1. Extract the ZIP and keep the folder structure intact.
 2. Open `index.html` in a browser to preview the home page.
 3. Read `documentation/QUICK-START.md`.
-4. Replace OrbitDesk sample branding, text, pricing and links with accurate details.
+4. Replace the Atlas and OrbitDesk demo branding, text, pricing, links and metadata with accurate details for your own business.
 5. Configure the contact email in `assets/js/main.js`.
 6. Upload the complete folder structure to a static web host.
 
