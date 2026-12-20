@@ -1,53 +1,24 @@
-# Atlas — SaaS & Technology Website Template
+# Morrow — Premium E-commerce Website Template
 
-Atlas is a premium responsive website template for SaaS products, technology startups and software teams. It uses a custom dark interface, gradient accents, product UI visuals and a structured multi-page architecture.
+Morrow is a responsive, editorial-style storefront template for independent product brands. It uses plain HTML, CSS and vanilla JavaScript.
 
-## Included pages
-- Solutions overview
-- Home
-- Product
-- Features
-- Integrations
-- Pricing
-- Solutions for Startups
-- Solutions for Teams
-- Security & Trust
-- Resources
-- About
-- FAQs
-- Contact
+## Pages
+Home; Shop with search, category filtering and sorting; Collections and a Desk & Living collection; three individual product pages; Our Story; Journal; Contact; FAQs; Shipping & Returns; Shopping Bag; Demo Checkout; Demo Order Confirmation; and a custom 404 page. Each page is a separate HTML document with its own title and description.
 
-Each page is a separate HTML document in its own folder with a readable URL.
+## Interactions
+- Responsive mobile navigation.
+- Search, category filtering and sorting on the shop page.
+- Add-to-bag controls on product cards and product pages.
+- Browser-persisted bag with quantity controls and item removal.
+- Demo coupon MORROW10 (10% demonstration discount).
+- Cart and checkout summaries.
+- Client-side checkout validation and local demo confirmation.
+- Configurable contact email with mailto handoff.
 
-## Included files
-- `assets/css/styles.css` — design system and responsive components.
-- `assets/js/main.js` — mobile navigation, working pricing display toggle and email handoff.
-- `assets/images/favicon.svg` — Atlas favicon.
-- `assets/images/dashboard-preview.svg` — sample dashboard illustration.
-- `documentation/QUICK-START.md` — setup instructions.
-- `documentation/CUSTOMIZATION.md` — editing and configuration.
-- `PRODUCT-FACTS.md` — product contents and limitations.
-- `LICENSE.txt` — single-site license.
+## Technology
+HTML5, CSS3, vanilla JavaScript and original local SVG illustrations. No framework, package manager, remote fonts, stock image CDN or build step is required.
 
-## Quick start
-1. Extract the ZIP and keep the folder structure intact.
-2. Open `index.html` in a browser to preview the home page.
-3. Read `documentation/QUICK-START.md`.
-4. Replace the Atlas and OrbitDesk demo branding, text, pricing, links and metadata with accurate details for your own business.
-5. Configure the contact email in `assets/js/main.js`.
-6. Upload the complete folder structure to a static web host.
+## Important limitations
+Morrow is a static website template, not a live commerce platform. Its shopping bag is stored in localStorage in one browser. Checkout is demonstration-only: it does not take payment, submit an order or transmit customer information. The brand, products, prices, images and policy content are fictional sample content.
 
-No framework, package manager or build step is required.
-
-## Important demo-content notice
-Atlas is a website template, not a functioning SaaS application. OrbitDesk is fictional sample branding. The dashboard is illustrative and contains sample data. Prices, integration categories, security wording, resources and company details are placeholders. Replace them before publishing. Do not claim customer adoption, certifications, features, integrations or results you cannot substantiate.
-
-## Interactions and limitations
-- Mobile navigation opens and closes with Escape support.
-- The pricing page has a working monthly/annual display toggle. Prices are examples only and are not connected to billing.
-- FAQ items use native HTML disclosure controls.
-- The contact form validates fields and prepares a `mailto:` message. The visitor must review and send it. No server receives or stores submissions.
-- There is no CMS, login, database, checkout, booking system, analytics, newsletter service, hosting or server-side form processor.
-
-## License
-One valid purchase permits use and customization for one business website or one client project. You may not redistribute or resell the template files as a standalone product. Read `LICENSE.txt` for full terms.
+Read PRODUCT-FACTS.md, docs/QUICK-START.md, docs/CUSTOMIZATION.md and LICENSE.txt before commercial use.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate Atlas HTML pages and local links before deployment."""
+"""Validate Morrow HTML pages and local links before deployment."""
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
@@ -79,7 +79,7 @@ def main():
         for error in errors:
             print(f"- {error}")
         return 1
-    print(f"Atlas validation passed: {len(pages)} pages; unique titles and descriptions; exactly one H1 per page; all local links and assets resolve.")
+    print(f"Morrow validation passed: {len(pages)} pages; unique titles and descriptions; exactly one H1 per page; all local links and assets resolve.")
     return 0
 
 if __name__ == "__main__":

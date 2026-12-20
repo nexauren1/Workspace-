@@ -1,38 +1,16 @@
-ATLAS — SAAS & TECHNOLOGY WEBSITE TEMPLATE
-STANDARD SINGLE-SITE LICENSE
-Version 1.0.0
+MORROW — PREMIUM E-COMMERCE WEBSITE TEMPLATE
+STANDARD SINGLE-SITE LICENSE · VERSION 1.0.0
 
-This license applies to a valid purchase of the Atlas website template from the authorized seller.
-
-1. PERMITTED USE
-One valid purchase grants one licensee a non-exclusive, non-transferable right to:
-- Use and customize Atlas to create one website for one business or one client project.
-- Edit, adapt and combine the template with the licensee's own copy, brand identity, images and other content.
-- Publish that customized website on one production domain.
-- Make reasonable backup copies for that same website project.
+A valid purchase grants one licensee a non-exclusive, non-transferable right to use and customize Morrow for one business website or one client project, publish that customized website on one production domain, and make reasonable backups for the same project.
 
 A separate license is required for another unrelated business or client project.
 
-2. RESTRICTIONS
-The licensee may not:
-- Resell, sublicense, share, publish or redistribute the template files as a standalone product.
-- Include the template, or substantially unchanged parts of it, in another product intended for redistribution or resale.
-- Publish the source files as a competing template, theme, UI kit or stock-asset product.
-- Claim authorship of the original Atlas template.
-- Share the purchased download with people who have not obtained their own license.
-- Use the template or its contents for unlawful, misleading or infringing purposes.
+The licensee may not resell, sublicense, share, publish or redistribute the template files as a standalone product; include substantially unchanged files in another product for redistribution; publish the source as a competing template or UI kit; claim authorship of the original Morrow template; or share the purchase with unlicensed users.
 
-3. THIRD-PARTY MATERIALS
-The package uses HTML, CSS, vanilla JavaScript and local SVG artwork. No paid stock photos, paid fonts or external JavaScript libraries are intentionally included. Any content or assets added by the licensee must be used under their own applicable rights and terms.
+The template and original demo assets remain the intellectual property of their author. This license grants usage rights only and does not transfer ownership.
 
-4. OWNERSHIP
-The original template remains the intellectual property of its author. This license grants the usage rights described above; it does not transfer copyright or ownership of the original template.
+Morrow is a static website template. Its cart and checkout are front-end demonstrations. No payment, order, inventory, account, database, email delivery or server function is provided.
 
-5. PRODUCT LIMITATIONS
-Atlas is a static front-end website template. It does not include hosting, a domain, a database, a CMS, an actual SaaS application, user accounts, authentication, payment processing, bookings, analytics, server-side form delivery, ongoing maintenance or a guarantee of search rankings, sales, leads or business results. The contact form prepares a message in the visitor's email application; it does not send or store submissions on a server.
+The template is supplied "as is" without guarantees of commercial results, uninterrupted operation, compatibility with every host or fitness for a particular purpose. The licensee is responsible for testing, securing and maintaining the customized website; replacing all sample content; checking applicable laws; and obtaining rights to any additional content or assets.
 
-6. SUPPORT AND UPDATES
-Support, updates and delivery terms apply only when expressly stated on the sales page or in the purchase terms. No ongoing maintenance, customization service or future update is implied by this license.
-
-7. GENERAL
-This is plain-language product license text, not individualized legal advice. The seller should review it for the applicable marketplace, jurisdiction and sales model before offering the product.
+By using the template, the licensee agrees to these terms.

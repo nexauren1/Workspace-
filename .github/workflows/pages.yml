@@ -1,4 +1,4 @@
-name: Deploy Atlas template preview
+name: Deploy Morrow preview
 on:
   push:
     branches: [main]
@@ -20,32 +20,26 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
+      - name: Check out source
         uses: actions/checkout@v4
-
-      - name: Validate pages, metadata and local links
+      - name: Validate before deploy
         run: |
           python3 .github/scripts/validate_site.py
-          node --check assets/js/main.js
-
+          node --check assets/js/store.js
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
         with:
           enablement: true
-
-      - name: Prepare clean website artifact
-        shell: bash
+      - name: Prepare public site
         run: |
           mkdir public
-          cp index.html public/
-          cp -R about assets contact faq features integrations pricing product resources security solutions public/
+          cp index.html 404.html public/
+          cp -R about assets cart checkout collections contact faq journal order-confirmation products shipping-returns shop public/
           touch public/.nojekyll
-
-      - name: Upload preview files
+      - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:
           path: public
-
       - name: Deploy preview
         id: deployment
         uses: actions/deploy-pages@v4
