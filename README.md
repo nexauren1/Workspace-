@@ -1,70 +1,98 @@
-# Northline — Multi-page Corporate Website Template
+# Northline — Multi-Page Website Template
 
-A responsive, multi-page HTML template for consultancies and professional service businesses. Northline is fictional demo branding; all copy is illustrative and must be replaced before a real business launch.
+Thank you for purchasing Northline.
 
-## Product facts
+Northline is an editable, responsive website starter for consultancies, agencies and professional service businesses. It is built with plain HTML, CSS and vanilla JavaScript, so you can customize the files directly without installing a framework or running a build process.
 
-- **Format:** Static HTML, CSS and vanilla JavaScript.
-- **Pages:** Home, About, Services, three individual service pages, Process, FAQs and Contact.
-- **URL structure:** Each page has its own folder and \`index.html\`, so pages use readable directory URLs such as \`/about/\` and \`/services/business-strategy/\`.
-- **Dependencies:** No framework, package manager, build step, external font, icon library or JavaScript library is required.
-- **Assets:** Original CSS/SVG visual elements and a local SVG favicon. No stock photography is bundled.
-- **Contact:** Email-app handoff using \`mailto:\`; the form does not send to a server, store submissions or guarantee delivery.
-- **Optional WhatsApp:** A link appears only after a valid international number is configured in \`assets/js/main.js\`.
-- **Not included:** CMS, admin panel, database, login, booking, payments, analytics, newsletter service, hosting, domain registration or server-side form processing.
+## Included in your download
 
-## Included pages and URLs
+- **9 separate pages:** Home, About, Services, Business Strategy, Digital Presence, Operations & Growth, Process, FAQs and Contact.
+- **Clean page paths:** Each page has its own folder and `index.html`, for example `/about/` and `/services/business-strategy/`.
+- **Responsive layout:** Shared navigation with a mobile menu, reusable page sections and responsive styling.
+- **Editable design:** Shared CSS files, local SVG favicon and original CSS/SVG decorative elements.
+- **Contact page:** Labelled enquiry fields and a `mailto:` handoff to the visitor's email application.
+- **Optional WhatsApp link:** Can be enabled by adding a valid international number in the configuration.
+- **Page metadata:** Individual page titles, meta descriptions and Open Graph text are included as editable starting points.
+- **Guides:** Quick-start and customization instructions are in the `documentation` folder.
 
-| Page | URL path |
+## Pages
+
+| Page | File |
 |---|---|
-| Home | \`/\` |
-| About | \`/about/\` |
-| Services overview | \`/services/\` |
-| Business strategy | \`/services/business-strategy/\` |
-| Digital presence | \`/services/digital-presence/\` |
-| Operations & growth | \`/services/operations/\` |
-| Process | \`/process/\` |
-| FAQs | \`/faq/\` |
-| Contact | \`/contact/\` |
+| Home | `index.html` |
+| About | `about/index.html` |
+| Services overview | `services/index.html` |
+| Business Strategy | `services/business-strategy/index.html` |
+| Digital Presence | `services/digital-presence/index.html` |
+| Operations & Growth | `services/operations/index.html` |
+| Process | `process/index.html` |
+| FAQs | `faq/index.html` |
+| Contact | `contact/index.html` |
 
-The paths above are relative to the website root. When hosted as a GitHub Pages project site, the repository prefix appears before them.
+## Get started
 
-## Files
+1. Extract the ZIP file.
+2. Keep the included folder structure and file locations unchanged.
+3. Open `index.html` in a browser to preview the home page.
+4. Read `documentation/QUICK-START.md` and `documentation/CUSTOMIZATION.md`.
+5. Replace the sample brand, text and contact details before publishing.
+6. Upload the complete website folder to a static website host. Do not upload only the home page; all page folders and the `assets` folder are required.
 
-- \`index.html\` — Home page.
-- \`about/index.html\`, \`services/**/index.html\`, \`process/index.html\`, \`faq/index.html\`, \`contact/index.html\` — Individual page documents.
-- \`assets/css/styles.css\` — Shared design system.
-- \`assets/css/pages.css\` — Multi-page layouts and responsive page components.
-- \`assets/js/main.js\` — Mobile navigation, contact handoff, optional WhatsApp link and subtle motion.
-- \`assets/images/favicon.svg\` — Editable favicon.
-- \`documentation/QUICK-START.md\` — Installation and launch checklist.
-- \`documentation/CUSTOMIZATION.md\` — Editing and configuration guide.
-- \`PRODUCT-FACTS.md\` — Accurate feature and limitation summary.
-- \`LICENSE.txt\` — Single-site product license text.
+No package manager, framework, command-line build step or external JavaScript library is required.
 
-## Quick start
+## Important customization
 
-1. Download and extract the product package.
-2. Keep the folder structure intact.
-3. Open \`index.html\` in a browser to preview the home page.
-4. Open the other folders to inspect their pages.
-5. Read \`documentation/QUICK-START.md\` before publishing.
+### Replace the sample content
 
-## Contact form limitations
+Northline is fictional demonstration branding. Replace the brand name, headings, paragraphs, service descriptions, footer copy and contact details with accurate information about your business. Remove any sample statement that does not apply to your business.
 
-The contact form validates required fields and creates a \`mailto:\` link. It opens the visitor's default email application with the message prepared. The visitor must review and send it. This static website has no server, database or form endpoint, and cannot confirm that an email was sent. For direct form delivery, connect a separate provider or backend and update the privacy information.
+Do not publish fictional customer testimonials, client logos, awards, statistics, case studies or guarantees.
 
-## Honest-content checklist
+### Configure email and WhatsApp
 
-- Replace the fictional Northline branding and all example copy.
-- Do not publish fictional testimonials, client logos, awards, statistics or case studies.
-- Describe only services you actually provide.
-- Replace \`hello@example.com\` and test the email handoff.
-- Configure WhatsApp only with a verified number.
-- Update every page's title, meta description and Open Graph copy.
-- Check every navigation link and test at phone, tablet and desktop widths.
-- Add your own privacy, legal, cookie or tracking disclosures if your final site uses tools that require them.
+Open `assets/js/main.js` and find the `SITE_CONFIG` object near the top.
 
-## Public preview notice
+- Set `contactEmail` to an inbox you actively monitor.
+- Set `whatsappNumber` to a valid international number containing the country code and digits only. Use 8–15 digits. Leave it empty to keep the WhatsApp link hidden.
 
-This GitHub repository is public and its source files can be inspected or cloned by anyone. Treat it as a preview/demo repository, not a protected customer download. Do not advertise the source code as exclusive or access-controlled. Provide the buyer package separately through the chosen sales platform, and make sure its contents and version match the product listing.
+**Contact form limitation:** The form validates the fields and prepares a message in the visitor's default email application using `mailto:`. The visitor must review and send the email. The website does not send the message to a server, store submissions or confirm delivery. A configured email application is required on the visitor's device.
+
+### Adjust the design
+
+- `assets/css/styles.css` — shared colours, typography, spacing and core components.
+- `assets/css/pages.css` — multi-page layouts and page-specific components.
+- `assets/images/favicon.svg` — editable SVG favicon.
+- Each page's HTML file — its content, title, description and social metadata.
+
+When changing page folder names, update every navigation and content link that points to those folders.
+
+## What is not included
+
+Northline is a static front-end template. The purchase does not include a CMS, visual page builder, admin dashboard, user accounts, database, online bookings, calendar integration, payment checkout, shopping cart, newsletter service, analytics, tracking, server-side form processing, domain registration, web hosting, maintenance or guaranteed search rankings and business results.
+
+No stock photography, paid fonts or external code libraries are bundled.
+
+## License
+
+The included `LICENSE.txt` explains the standard single-site usage rights. In summary, one valid purchase allows use and customization for one business website or one client project. The template files may not be redistributed or resold as a standalone product. Read the full license before use.
+
+## Before publishing checklist
+
+- [ ] Replace the Northline brand and all fictional sample text.
+- [ ] Configure and test the email address.
+- [ ] Configure WhatsApp only if you have a verified number.
+- [ ] Update the page titles, meta descriptions and Open Graph text on all nine pages.
+- [ ] Add your own genuine images and confirm you have permission to use them.
+- [ ] Test every menu item, page link and contact interaction.
+- [ ] Check the site on a phone, tablet and desktop.
+- [ ] Add any privacy, cookie, legal or tracking disclosures required by the services you choose to use.
+
+## Technical details
+
+- HTML5, CSS and vanilla JavaScript.
+- Static files; no backend or database.
+- No build step or package installation.
+- The full folder structure must be preserved when hosting.
+- The template is supplied as-is; hosting, custom development and ongoing maintenance are not included unless separately agreed.
+
+Thank you for choosing Northline.
